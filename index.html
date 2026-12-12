@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="paper">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Валерий Петрович Козин (1939–2018) — Тихий кабинет, жизнеописание и философские труды</title>
+  <meta name="description" content="Мемориальный кабинет, жизнеописание, философские трактаты, письма и семейная фотолетопись Валерия Петровича Козина (25.03.1939 – 15.09.2018)." />
+  <meta name="robots" content="index, follow, noimageindex" />
+  <meta name="googlebot" content="index, follow, noimageindex" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="reading-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#home" class="brand" id="brand-home">
+        <div class="brand-monogram" aria-hidden="true">ВК</div>
+        <div class="brand-text">
+          <span class="brand-name">Валерий Петрович Козин</span>
+          <span class="brand-dates">25.03.1939 — 15.09.2018 · Тихий кабинет</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <button class="nav-link active" data-route="home">Кабинет</button>
+        <button class="nav-link" data-route="portrait">Личность и взгляды</button>
+        <button class="nav-link" data-route="timeline">Жизнь и род</button>
+        <button class="nav-link" data-route="works">Трактаты (9)</button>
+        <button class="nav-link" data-route="bookshelf">Книжный шкаф</button>
+        <button class="nav-link" data-route="gallery">Фотолетопись (60)</button>
+      </nav>
+
+      <button class="theme-toggle" id="theme-toggle" type="button" title="Переключить освещение кабинета">
+        <span id="theme-icon">🕯️</span>
+        <span id="theme-label">Вечерняя лампа</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container" id="app-root">
+    <!-- Dynamic views rendered cleanly by app.js -->
+  </main>
+
+  <!-- Full-screen Archival Photo Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фотографии">
+    <div class="lb-top-actions">
+      <button class="lb-action-btn" id="lb-zoom" type="button" aria-label="Увеличить снимок" title="Увеличить или уменьшить снимок">🔍 Увеличить</button>
+      <a class="lb-action-btn" id="lb-open-orig" href="" target="_blank" rel="noopener" title="Открыть полный файл в новой вкладке">↗ Полный размер</a>
+      <button class="lb-btn lb-close" id="lb-close" aria-label="Закрыть">✕</button>
+    </div>
+    <button class="lb-btn lb-prev" id="lb-prev" aria-label="Предыдущий снимок">‹</button>
+    <div class="lightbox-content">
+      <img class="lightbox-img" id="lb-img" src="" alt="" title="Нажмите, чтобы увеличить или уменьшить" />
+      <div class="lightbox-caption" id="lb-caption"></div>
+      <div class="lightbox-counter" id="lb-counter"></div>
+    </div>
+    <button class="lb-btn lb-next" id="lb-next" aria-label="Следующий снимок">›</button>
+  </div>
+
+  <footer class="site-footer">
+    <div style="max-width: 680px; margin: 0 auto;">
+      <div class="serif-display" style="font-size: 1.25rem; color: var(--text-primary); margin-bottom: 0.35rem;">
+        Памяти Валерия Петровича Козина (25 марта 1939 — 15 сентября 2018)
+      </div>
+      <div style="font-style: italic; margin-bottom: 0.65rem;">
+        «Вещи и дела, аще не написаннии бывают, тмою покрываются и гробу беспамятства предаются, написании же яко одушевлении…»
+      </div>
+      <div class="ui-sans" style="font-size: 0.76rem; opacity: 0.8;">
+        Семейный мемориальный архив и собрание рукописей
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/works.js"></script>
+  <script src="data/archive.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
