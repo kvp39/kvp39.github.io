@@ -1,0 +1,65 @@
+# Защита семейного фотоархива от поиска по картинкам и ИИ-краулеров
+# Текстовые страницы и философские труды В. П. Козина открыты для обычного поиска.
+
+User-agent: Googlebot-Image
+Disallow: /
+
+User-agent: YandexImages
+Disallow: /
+
+User-agent: MSNBot-Media
+Disallow: /
+
+User-agent: ImagesiftBot
+Disallow: /
+
+# Запрет сбора материалов для обучения ИИ-моделей и датасетов
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ChatGPT-User
+Disallow: /
+
+User-agent: OAI-SearchBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: FacebookBot
+Disallow: /
+
+User-agent: Meta-ExternalAgent
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: PerplexityBot
+Disallow: /
+
+User-agent: Diffbot
+Disallow: /
+
+User-agent: omgili
+Disallow: /
+
+# Основные поисковые системы: индексация текстов разрешена, папка фотографий закрыта
+User-agent: *
+Disallow: /assets/photos/
+Allow: /
